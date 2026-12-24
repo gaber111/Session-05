@@ -4,6 +4,8 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-1f2937?style=flat-square)
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-05/](https://gaber111.github.io/Session-05/)
+
 ## 📖 1. Project Overview
 
 Session 05 was the first page that put everything together instead of practising one tag at a time. It is a single document, built section by section:
